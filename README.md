@@ -1,16 +1,22 @@
-## Hi there 👋
+![border](https://files.catbox.moe/0m2nq6.png)
 
-<!--
-**StelleIrl/stelleirl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+&emsp;
 
-Here are some ideas to get you started:
+<a href="https://x.com/i/status/1947980742853570658"> <img src="https://files.catbox.moe/vyxca8.jpg" alt="sample">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+&emsp;
+
+![border](https://files.catbox.moe/yiwzcw.png) 
+
+
+$${I&emsp;Finally&emsp;Find&emsp;You&emsp;}$$ 
+
+
+&emsp;&emsp;&emsp;<a href="https://pin.it/65UferjbA"> <img src="https://files.catbox.moe/7lyrox.jpg" width="150" height="150" alt="Sample"><a href="https://pin.it/65UferjbA"/> <img src="https://files.catbox.moe/l1kc9z.jpg" width="150" height="150" alt="Sample"><a href="https://pin.it/65UferjbA"/> <img src="https://files.catbox.moe/0ajuo3.jpg" width="150" height="150" alt="Sample">
+
+&emsp;
+&emsp;
+![border](https://files.catbox.moe/t650a8.png) 
+&emsp;
+&emsp;
+
